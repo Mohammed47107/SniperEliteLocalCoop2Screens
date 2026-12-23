@@ -17,15 +17,16 @@ No contiene ni distribuye archivos del juego: todo es código propio.
 - Dos monitores. Probado con dos de 1920×1080; con otras resoluciones o tamaños distintos no se ha probado.
 - `SniperElite.exe` original de Steam. El plugin comprueba los bytes antes de tocar nada: o se instala entero o no cambia nada.
 - [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader) como `dinput8.dll` en la carpeta del juego.
-- [SniperEliteLocalCoopMod](https://github.com/Mohammed47107/SniperEliteLocalCoopMod) (`SniperElite.Coop.asi`): activa el coop de dos jugadores.
-- [SniperEliteXInputPad](https://github.com/Mohammed47107/SniperEliteXInputPad) 1.0 o posterior (`SniperElite.XInputPad.asi`): el mando del jugador 2.
+- Un mando XInput para el jugador 2.
+
+El `.zip` de [Releases](../../releases) ya incluye los otros dos plugins que hacen falta: el coop de dos jugadores ([SniperEliteLocalCoopMod](https://github.com/Mohammed47107/SniperEliteLocalCoopMod)) y el mando ([SniperEliteXInputPad](https://github.com/Mohammed47107/SniperEliteXInputPad)).
 
 Para que la imagen no salga estirada en pantalla ancha se recomienda un parche de pantalla ancha.
 
 ## Instalación
 
-1. Instala los requisitos de arriba.
-2. Copia `SniperElite.DosPantallas.asi` (de [Releases](../../releases)) a la carpeta `scripts\` del juego.
+1. Instala Ultimate ASI Loader, si no lo tienes.
+2. Descarga el `.zip` de [Releases](../../releases) y descomprímelo en la carpeta del juego (donde está `SniperElite.exe`).
 3. En Windows, configura los monitores como **escritorio extendido**.
 4. Abre el juego. Pasa a modo ventana sin bordes y usa los dos monitores. Se crea `scripts\SniperElite.DosPantallas.ini`.
 
@@ -38,7 +39,7 @@ Para que el jugador 2 tenga su propia sensibilidad, crea un segundo perfil en el
 
 ## Cambiar entre dos pantallas y pantalla dividida
 
-Copia `CambiarPantallas.bat` a la carpeta del juego y haz doble clic: cada vez cambia entre las dos pantallas y la pantalla dividida normal, y te dice cuál queda. Se aplica al abrir el juego.
+Haz doble clic en `CambiarPantallas.bat`, en la carpeta del juego: cada vez cambia entre las dos pantallas y la pantalla dividida normal, y te dice cuál queda. Se aplica al abrir el juego.
 
 ## Opciones (`SniperElite.DosPantallas.ini`)
 
