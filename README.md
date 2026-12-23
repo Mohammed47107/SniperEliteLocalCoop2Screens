@@ -36,6 +36,10 @@ Para que la imagen no salga estirada en pantalla ancha se recomienda un parche d
 
 Para que el jugador 2 tenga su propia sensibilidad, crea un segundo perfil en el juego. Se usa el primero distinto al del jugador 1, o el que pongas en `Perfil=`.
 
+## Cambiar entre dos pantallas y pantalla dividida
+
+Copia `CambiarPantallas.bat` a la carpeta del juego y haz doble clic: cada vez cambia entre las dos pantallas y la pantalla dividida normal, y te dice cuál queda. Se aplica al abrir el juego.
+
 ## Opciones (`SniperElite.DosPantallas.ini`)
 
 | Opción | Qué hace |
