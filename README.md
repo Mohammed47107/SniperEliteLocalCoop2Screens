@@ -1,0 +1,71 @@
+# SniperEliteLocalCoop2Screens — coop local de Sniper Elite (2005, PC Steam) en dos monitores
+
+Juega el coop local de Sniper Elite **con un monitor para cada jugador**, los dos a pantalla completa, en un solo PC y con una sola copia del juego abierta.
+
+No contiene ni distribuye archivos del juego: todo es código propio.
+
+## Qué hace
+
+- Cada jugador ve su vista completa en su monitor, con su HUD, en vez de media pantalla.
+- Menús, cinemáticas y cámara de bala se ven a la vez en los dos monitores.
+- El jugador 2 usa **su propio perfil**, con su sensibilidad.
+- El ratón del jugador 1 no se escapa al otro monitor mientras se juega.
+- Si un objetivo se queda esperando a los dos jugadores, lo anota en el registro. Con `ZonasConUno=1` basta con que llegue uno.
+
+## Requisitos
+
+- Dos monitores. Probado con dos de 1920×1080; con otras resoluciones o tamaños distintos no se ha probado.
+- `SniperElite.exe` original de Steam. El plugin comprueba los bytes antes de tocar nada: o se instala entero o no cambia nada.
+- [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader) como `dinput8.dll` en la carpeta del juego.
+- [SniperEliteLocalCoopMod](https://github.com/Mohammed47107/SniperEliteLocalCoopMod) (`SniperElite.Coop.asi`): activa el coop de dos jugadores.
+- [SniperEliteXInputPad](https://github.com/Mohammed47107/SniperEliteXInputPad) 1.0 o posterior (`SniperElite.XInputPad.asi`): el mando del jugador 2.
+
+Para que la imagen no salga estirada en pantalla ancha se recomienda un parche de pantalla ancha.
+
+## Instalación
+
+1. Instala los requisitos de arriba.
+2. Copia `SniperElite.DosPantallas.asi` (de [Releases](../../releases)) a la carpeta `scripts\` del juego.
+3. En Windows, configura los monitores como **escritorio extendido**.
+4. Abre el juego. Pasa a modo ventana sin bordes y usa los dos monitores. Se crea `scripts\SniperElite.DosPantallas.ini`.
+
+## Cómo jugar
+
+1. Con el coop activado (**F9** en el menú lo alterna), entra en **Single Player Game** y empieza o carga una misión.
+2. Jugador 1: monitor principal, teclado y ratón. Jugador 2: el otro monitor, con el mando.
+
+Para que el jugador 2 tenga su propia sensibilidad, crea un segundo perfil en el juego. Se usa el primero distinto al del jugador 1, o el que pongas en `Perfil=`.
+
+## Opciones (`SniperElite.DosPantallas.ini`)
+
+| Opción | Qué hace |
+|---|---|
+| `Activado` | `0` = pantalla dividida normal, en un monitor |
+| `Intercambiar` | `1` = jugador 1 en el monitor secundario |
+| `MonitorSecundario` | Con más de dos monitores, cuál usa el jugador 2 |
+| `MenusEnAmbos` | `0` = pausa y mapa solo en el monitor del jugador 1 |
+| `AtraparRaton` | Mantiene el ratón en el monitor del jugador 1 mientras se juega |
+| `Perfil` | Nombre del perfil del jugador 2 |
+| `ZonasConUno` | `1` = las zonas que esperan a los dos se cumplen con uno |
+
+## Por comprobar
+
+- Algunos subtítulos o avisos podrían salir solo en el monitor del jugador 1.
+- Al apuntar puede verse una zona algo más oscura en el centro, en proporción 4:3 (solo visual).
+
+## Compilar
+
+MinGW de 32 bits en `C:\MinGW`: ejecuta `build.bat`. Cómo funciona por dentro: [NOTAS-TECNICAS.md](NOTAS-TECNICAS.md).
+
+## Aviso
+
+Mod no oficial, sin relación con Rebellion. Necesitas tu propia copia de Sniper Elite (Steam).
+
+## Créditos
+
+- **Mohammed47107**: idea del proyecto, pruebas, investigación del juego y dirección del mod.
+- **Claude (Anthropic)**: asistente de IA; código del plugin e ingeniería inversa del ejecutable, hecho junto al autor.
+
+## Licencia
+
+MIT (ver [LICENSE](LICENSE)).
