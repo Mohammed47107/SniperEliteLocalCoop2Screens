@@ -1,5 +1,10 @@
 # SniperEliteLocalCoop2Screens — coop local de Sniper Elite (2005, PC Steam) en dos monitores
 
+> [!IMPORTANT]
+> **Sin Ultimate ASI Loader el mod no hace nada.** Descarga la versión de 32 bits (x86) [aquí](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases) y copia su `dinput8.dll` junto a `SniperElite.exe`.
+>
+> **The mod does nothing without Ultimate ASI Loader.** Get the 32-bit (x86) version [here](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases) and copy its `dinput8.dll` next to `SniperElite.exe`.
+
 Juega el coop local de Sniper Elite **con un monitor para cada jugador**, los dos a pantalla completa, en un solo PC y con una sola copia del juego abierta.
 
 No contiene ni distribuye archivos del juego: todo es código propio.
